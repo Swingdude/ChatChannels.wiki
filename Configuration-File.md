@@ -50,7 +50,7 @@ In the config file:
 ```
     nick-max-length: 15
 ```
-Function: This is the maximum length of a nickname AFTER formatting. For example, the nickname `&lBold` would be measured as having a length of four, not 6.
+Function: This is the maximum length of a nickname AFTER formatting. For example, the nickname `&lBold` would be measured as having a length of four, not six.
 
 ***
 
