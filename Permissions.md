@@ -7,6 +7,8 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.global` - Allows a player to use `/cg` to send global messages.
 
+`chatchannels.invite` - Allows a player to invite someone to their invite-only channel.
+
 `chatchannels.create` - Allows a player to create a channel using `/newchannel`.
 `chatchannels.create.invite-only` - Allows a player to create an invite-only channel.
 `chatchannels.create.passcode` - Allows a player to create a passcode-protected channel.
@@ -20,10 +22,6 @@ The permission for using flags in a channel will be added in an upcoming commit.
 
 `chatchannels.listplayers` - Allows a player to list all players in their channel.
 
-`chatchannels.spy` - Allows a player to enable or disable spy mode, which causes them to see all messages in all channels.
-
-`chatchannels.mute` - Allows a player to mute/unmute another player.
-
 `chatchannels.realname` - Allows a player to find the real name of a player with a nickname.
 
 `chatchannels.ignore` - Allows a player to ignore/unignore another player.
@@ -33,15 +31,15 @@ The permission for using flags in a channel will be added in an upcoming commit.
 `chatchannels.checkowner` - Allows a player to find the owner of their current channel.
 
 `chatchannels.delete` - Allows a player to delete their own channel from the channel list.
-`chatchannels.delete.override` - Allows a player to delete anyone's channel from the channel list.
 `chatchannels.delete.purge` - Allows a player to delete their channel from every list in the config.
 
 `chatchannels.ban` - Allows a player to ban or unban someone from their channel.
-`chatchannels.ban.override` - Allows a player to ban or unban anyone from a channel.
 
 `chatchannels.tune` - Allows a player to tune into a channel without joining it.
 
 `chatchannels.search` - Allows a player to search channels based on set flags.
+
+## Recommended for admins only.
 
 `chatchannels.restore` - Allows a player to restore a channel to the channel list without overriding any properties.
 
@@ -49,6 +47,15 @@ The permission for using flags in a channel will be added in an upcoming commit.
 
 `chatchannels.reload` - Allows a player to reload the files of ChatChannels.
 
+`chatchannels.nick.others` - Allows a player to change other player's nicknames.
 
-`chatchannels.invite` - Allows a player to invite someone to their invite-only channel.
+`chatchannels.delete.override` - Allows a player to delete anyone's channel from the channel list.
+
+`chatchannels.ban.override` - Allows a player to ban or unban anyone from a channel.
+
+`chatchannels.edit.override` - Allows a player to edit any channel.
+
+`chatchannels.spy` - Allows a player to enable or disable spy mode, which causes them to see all messages in all channels.
+
+`chatchannels.mute` - Allows a player to mute/unmute another player.
 
