@@ -1,6 +1,6 @@
 # Synopsis
 
-Here is a piece-by-piece breakdown of the config file of the latest version of ChatChannels, 0.4.0-BETA
+Here is a piece-by-piece breakdown of the config file of the latest version of ChatChannels, 0.5.0-BETA.
 
 ***
 
