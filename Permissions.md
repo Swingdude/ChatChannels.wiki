@@ -39,7 +39,7 @@ The permission for using flags in a channel will be added in an upcoming commit.
 
 `chatchannels.search` - Allows a player to search channels based on set flags.
 
-## Recommended for admins only.
+## Recommended for admins only
 
 `chatchannels.restore` - Allows a player to restore a channel to the channel list without overriding any properties.
 
