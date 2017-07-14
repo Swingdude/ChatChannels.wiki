@@ -45,6 +45,15 @@ Function: This gives any developers or contributors to ChatChannels a special pr
 
 ***
 
+### nick_max_length
+In the config file:
+```
+    nick-max-length: 15
+```
+Function: This is the maximum length of a nickname AFTER formatting. For example, the nickname `&lBold` would be measured as having a length of four, not 6.
+
+***
+
 ## Channel properties
 Most users will not have to modify this part, as the in-game commands are sufficient to modify the channels and their properties as one pleases.
 
