@@ -7,11 +7,11 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.global` - Allows a player to use `/cg` to send global messages.
 
-`chatchannels.invite` - Allows a player to invite someone to their invite-only channel.
-
 `chatchannels.create` - Allows a player to create a channel using `/newchannel`.
 `chatchannels.create.invite-only` - Allows a player to create an invite-only channel.
 `chatchannels.create.passcode` - Allows a player to create a passcode-protected channel.
+
+`chatchannels.invite` - Allows a player to invite someone to their invite-only channel.
 
 `chatchannels.edit` - Allows a player to use `/cedit`.  
 `chatchannels.edit.passcode` - Allows a player to edit the passcode to a channel that they own or are trusted to.  
@@ -58,4 +58,3 @@ The permission for using flags in a channel will be added in an upcoming commit.
 `chatchannels.spy` - Allows a player to enable or disable spy mode, which causes them to see all messages in all channels.
 
 `chatchannels.mute` - Allows a player to mute/unmute another player.
-
