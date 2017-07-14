@@ -1,4 +1,4 @@
 # Welcome to the ChatChannels wiki!
-This is the official wiki for the ChatChannels plugin.
-Here are some links to helpful pages:
-* https://github.com/Swingdude/ChatChannels/wiki/Configuration-File
+This is the official wiki for the ChatChannels plugin. It will be updated as new released come out.
+## Helpful pages:
+* [Configuration File](https://github.com/Swingdude/ChatChannels/wiki/Configuration-File)
