@@ -1,10 +1,9 @@
 # Synopsis
 This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BETA.
-## Command permissions
+## Recommended for all users
 `chatchannels.channels` - Allows a player to switch channels using the command `/channel`
 
 `chatchannels.nick` - Allows a player to change their nickname using `/cnick`
-`chatchannels.nick.others` - Allows a player to change other player's nicknames
 
 `chatchannels.global` - Allows a player to use `/cg` to send global messages.
 
@@ -49,6 +48,7 @@ The permission for using flags in a channel will be added in an upcoming commit.
 `chatchannels.purge` - Allows a player to delete a channel and all of its properties from the config.
 
 `chatchannels.reload` - Allows a player to reload the files of ChatChannels.
+
 
 `chatchannels.invite` - Allows a player to invite someone to their invite-only channel.
 
