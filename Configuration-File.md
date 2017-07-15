@@ -10,8 +10,8 @@ Here is a piece-by-piece breakdown of the config file of the latest version of C
 In the config file:
 ```
     colors:
-      PrimaryChannelSwitch: YELLOW
-      SecondaryChannelSwitch: AQUA
+      primary: YELLOW
+      secondary: AQUA
       error: RED
 ```
 Function: These values will change the color of the text outputted when ChatChannels sends a message.
