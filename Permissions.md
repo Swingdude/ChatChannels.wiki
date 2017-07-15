@@ -9,6 +9,8 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.global` - Allows a player to use `/cg` to send global messages.
 
+`chatchannels.pm` - Allows a player to send private messages.
+
 `chatchannels.create` - Allows a player to create a channel using `/newchannel`.
 `chatchannels.create.invite-only` - Allows a player to create an invite-only channel.
 `chatchannels.create.passcode` - Allows a player to create a passcode-protected channel.
