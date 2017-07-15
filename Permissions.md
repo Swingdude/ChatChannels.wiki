@@ -5,6 +5,8 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.nick` - Allows a player to change their nickname using `/cnick`
 
+`chatchannels.message.color` - Allows a player to use color in their messages.
+
 `chatchannels.global` - Allows a player to use `/cg` to send global messages.
 
 `chatchannels.create` - Allows a player to create a channel using `/newchannel`.
