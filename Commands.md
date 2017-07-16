@@ -34,9 +34,18 @@ Syntax: `/cmsg <player> <message>`
 ## Channel management commands
 
 ### /cedit
-Function: Edits a channel. Page for /cedit coming soon.  
-Arguments: see page  
-Syntax: see page  
+Function: Edits a channel's properties.
+Arguments: the channel to edit, the type of editing to do, key to edit, value to edit if applicable.  
+Applicable types for the key: `passcode`, `color`, `flag`  
+In case of `passcode` - `key` is the old passcode and `value` is the new passcode.  
+In case of `color` - `key` is the desired color and `value` is not used.  
+In case of `flag` - `key` is the flag and `value` is the new value.  
+Possible flags are:
+* `allow-tune`, which sets who is allowed to tune,
+* `join-messages`, which sets who sees channel join/leave messages, and 
+* `tune-messages`, which sets who sees channel tune/untune messages.  
+Possible values are: `none`, `trusted-only`, `owner-only`, and `all`.  
+Syntax: `/cedit <channel> <edittype> <key> <value>`
 
 ***
 
@@ -112,8 +121,13 @@ Syntax: `/cowner`
 
 ### /csearch
 Function: Searches the channel based on set parameters. See page. 
-Arguments: see page  
-Syntax: `/csearch <flags>` 
+Arguments: The flag(s) to search by and the search parameter(s).  
+Applicable flags are:
+* `-u`, which searches by user,  
+* `-o`, which searches by owner of the channel,  
+* `-n`, which searches by name (any part), and
+* `-s`, which searches by starting characters.  
+Syntax: `/csearch <flag> <searchparam> <flag> <searchparam>...` 
 
 ***
 
