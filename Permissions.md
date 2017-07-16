@@ -20,8 +20,9 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.edit` - Allows a player to use `/cedit`.  
 `chatchannels.edit.passcode` - Allows a player to edit the passcode to a channel that they own or are trusted to.  
-`chatchannels.edit.color` - Allows a player to edit the color of a channel that they own or are trusted to.
-The permission for using flags in a channel will be added in an upcoming commit.
+`chatchannels.edit.color` - Allows a player to edit the color of a channel that they own or are trusted to.  
+The permission for using flags in a channel will be added in an upcoming commit.  
+`chatchannels.edit.override` - Allows a player to edit any channel  
 
 `chatchannels.listchannels` - Allows a player to list all channels. Not recommended for large servers.
 
@@ -59,6 +60,8 @@ The permission for using flags in a channel will be added in an upcoming commit.
 `chatchannels.ban.override` - Allows a player to ban or unban anyone from a channel.
 
 `chatchannels.edit.override` - Allows a player to edit any channel.
+
+`chatchannels.invite.override` - Allows a player to invite another player to any channel. Also allows a player to join any invite-only channel.
 
 `chatchannels.spy` - Allows a player to enable or disable spy mode, which causes them to see all messages in all channels.
 
