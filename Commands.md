@@ -6,101 +6,153 @@ This page gives a detailed explanation of each command.
 ## Basic Commands
 
 ### /channel
-Function: Switches a player's channel.
-Arguments: the channel to switch to, the passcode to the channel (if applicable)
-Syntax: `/channel <channel> [passcode]`
+Function: Switches a player's channel.  
+Arguments: the channel to switch to, the passcode to the channel (if applicable)  
+Syntax: `/channel <channel> [passcode]`  
 
 ***
 
 ### /cnick
-Function: Changes a player's nickname.
-Arguments: The new nickname, the name of the player whose nickname to switch (if applicable)
-Syntax: `/cnick <nickname> [target]`
+Function: Changes a player's nickname.  
+Arguments: The new nickname, the name of the player whose nickname to switch (if applicable)  
+Syntax: `/cnick <nickname> [target]`  
 
 ***
 
 ### /cg
-Function: Sends a message to global chat without having to switch channels to the global channel.
-Arguments: The message to send
-Syntax: `/cg <message>`
+Function: Sends a message to global chat without having to switch channels to the global channel.  
+Arguments: The message to send  
+Syntax: `/cg <message>`  
 
 ***
 
 ### /newchannel
-Function: Creates a new channel.
-Arguments: The name of the new channel, a passcode or "invite-only" if applicable
-Syntax: `/newchannel <channelname> [passcode]` or `/newchannel <channelname> invite-only`
+Function: Creates a new channel.  
+Arguments: The name of the new channel, a passcode or "invite-only" if applicable  
+Syntax: `/newchannel <channelname> [passcode]` or `/newchannel <channelname> invite-only`  
 
 ***
 
 ### /cedit
-Function: Edits a channel. Page for /cedit coming soon.
-Arguments: see page
-Syntax: see page
+Function: Edits a channel. Page for /cedit coming soon.  
+Arguments: see page  
+Syntax: see page  
 
 ***
 
 ### /clist
-Function: Lists all channels.
-Arguments: none
-Syntax: `/clist`
+Function: Lists all channels.  
+Arguments: none  
+Syntax: `/clist`  
 
 ***
 
 ### /cplayers
-Function: Lists all players in one's channel.
-Arguments: none
-Syntax: `/cplayers`
+Function: Lists all players in one's channel.  
+Arguments: none  
+Syntax: `/cplayers`  
 
 ***
 
 ### /cspy
-Function: Allows a player to see all messages in all channels.
-Arguments: none
-Syntax: `/cspy`
+Function: Allows a player to see all messages in all channels.  
+Arguments: none  
+Syntax: `/cspy`  
 
 ***
 
 ### /cmute
-Function: Mutes or unmakes a player.
-Arguments: Player to be muted
-Syntax: `/cmute <player>`
+Function: Mutes or unmakes a player.  
+Arguments: Player to be muted  
+Syntax: `/cmute <player>`  
 
 ***
 
 ### /crealname
-Function: Finds the real name of a player.
-Arguments: Player to find the real name of
-Syntax: `/crealname <player`
+Function: Finds the real name of a player.  
+Arguments: Player to find the real name of  
+Syntax: `/crealname <player`  
 
 ***
 
 ### /cignore
-Function: Ignores/unignores a player.
-Arguments: Player to ignore/unignore
-Syntax: `/cignore <player>`
+Function: Ignores/unignores a player.  
+Arguments: Player to ignore/unignore  
+Syntax: `/cignore <player>`  
 
 ***
 
 ### /ctrust
-Function: Trusts/untrusts a player to edit the current channel.
-Arguments: Player to ignore/unignore
-Syntax: `/ctrust <player>`
+Function: Trusts/untrusts a player to edit the current channel.  
+Arguments: Player to ignore/unignore  
+Syntax: `/ctrust <player>`  
 
 ***
 
 ### /cowner
-Function: Finds the owner of the current channel.
-Arguments: none
-Syntax: `/cowner`
+Function: Finds the owner of the current channel.  
+Arguments: none  
+Syntax: `/cowner`  
 
 ***
 
 ### /cdel
-Function: Deletes a channel from the channel list. Channels deleted in this manner can be restored with /crestore.
-Arguments: Channel to delete
-Syntax: `/cdel <channel>`
+Function: Deletes a channel from the channel list. Channels deleted in this manner can be restored with `/crestore` unless specified with `purge`. See `/cpurge`.  
+Arguments: Channel to delete, purge if applicable  
+Syntax: `/cdel <channel> [purge]`  
 
 ***
 
-The rest of the commands to come!
+### /cban
+Function: Bans a player from the channel. They will be immediately moved to the default channel if they are in the channel.
+Arguments: Player to ban  
+Syntax: `/cban <player>`  
+
+***
+
+### /cpardon
+Function: Unbans a player from the channel.  
+Arguments: Player to unban  
+Syntax: `/cpardon <player>`  
+
+***
+
+### /ctune
+Function: Tunes into or out of a channel without joining it. One who is tuned int0 a channel will receive all messages from it but will not speak in it.  
+Arguments: Channel to tune into  
+Syntax: `/ctune <channel>`  
+
+***
+
+### /csearch
+Function: Searches the channel based on set parameters. See page. 
+Arguments: see page  
+Syntax: `/csearch <flags>` 
+
+***
+
+### /crestore
+Function: Adds a channel to the channel list without overwriting the existing properties. Does not check if the channel actually existed. Used for restoring channels deleted with `/cdel`  
+Arguments: Channel to restore.  
+Syntax: `/crestore <channel>`   
+
+***
+
+### /cpurge
+Function: Deletes a channel and all of its properties from the config file.  
+Arguments: Channel to purge.  
+Syntax: `/crestore <channel>`   
+
+***
+
+### /cinvite
+Function: Invites a player to an invite-only channel. The player will receive a notification when they are invited.  
+Arguments: Player to invite  
+Syntax: `/cinvite <player>`   
+
+***
+
+### /cmsg
+Function: Sends a private message to a player  
+Arguments: Recipient, message  
+Syntax: `/cmsg <player> <message>`   
