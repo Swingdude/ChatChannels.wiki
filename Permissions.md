@@ -21,7 +21,7 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 `chatchannels.edit` - Allows a player to use `/cedit`.  
 `chatchannels.edit.passcode` - Allows a player to edit the passcode to a channel that they own or are trusted to.  
 `chatchannels.edit.color` - Allows a player to edit the color of a channel that they own or are trusted to.  
-The permission for using flags in a channel will be added in an upcoming commit.  
+`chatchannels.edit.flags` - Allows a player to edit the flags of a channel that they own or are trusted to.  
 `chatchannels.edit.override` - Allows a player to edit any channel  
 
 `chatchannels.listchannels` - Allows a player to list all channels. Not recommended for large servers.
