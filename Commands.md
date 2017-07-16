@@ -33,13 +33,6 @@ Syntax: `/newchannel <channelname> [passcode]` or `/newchannel <channelname> inv
 
 ***
 
-### /cedit
-Function: Edits a channel. Page for /cedit coming soon.  
-Arguments: see page  
-Syntax: see page  
-
-***
-
 ### /clist
 Function: Lists all channels.  
 Arguments: none  
@@ -68,38 +61,10 @@ Syntax: `/cignore <player>`
 
 ***
 
-### /ctrust
-Function: Trusts/untrusts a player to edit the current channel.  
-Arguments: Player to ignore/unignore  
-Syntax: `/ctrust <player>`  
-
-***
-
 ### /cowner
 Function: Finds the owner of the current channel.  
 Arguments: none  
 Syntax: `/cowner`  
-
-***
-
-### /cdel
-Function: Deletes a channel from the channel list. Channels deleted in this manner can be restored with `/crestore` unless specified with `purge`. See `/cpurge`.  
-Arguments: Channel to delete, purge if applicable  
-Syntax: `/cdel <channel> [purge]`  
-
-***
-
-### /cban
-Function: Bans a player from the channel. They will be immediately moved to the default channel if they are in the channel.
-Arguments: Player to ban  
-Syntax: `/cban <player>`  
-
-***
-
-### /cpardon
-Function: Unbans a player from the channel.  
-Arguments: Player to unban  
-Syntax: `/cpardon <player>`  
 
 ***
 
@@ -117,17 +82,54 @@ Syntax: `/csearch <flags>`
 
 ***
 
+### /cmsg
+Function: Sends a private message to a player  
+Arguments: Recipient, message  
+Syntax: `/cmsg <player> <message>` 
+
+## Channel management commands
+
+### /cedit
+Function: Edits a channel. Page for /cedit coming soon.  
+Arguments: see page  
+Syntax: see page  
+
+***
+
+### /cban
+Function: Bans a player from the channel. They will be immediately moved to the default channel if they are in the channel.
+Arguments: Player to ban  
+Syntax: `/cban <player>`  
+
+***
+
+### /cpardon
+Function: Unbans a player from the channel.  
+Arguments: Player to unban  
+Syntax: `/cpardon <player>`  
+
+***
+
 ### /cinvite
-Function: Invites a player to an invite-only channel. The player will receive a notification when they are invited.  
+Function: Invites/uninvites a player to an invite-only channel. The player will receive a notification when they are invited.  
 Arguments: Player to invite  
 Syntax: `/cinvite <player>`   
 
 ***
 
-### /cmsg
-Function: Sends a private message to a player  
-Arguments: Recipient, message  
-Syntax: `/cmsg <player> <message>` 
+### /ctrust
+Function: Trusts/untrusts a player to edit the current channel.  
+Arguments: Player to ignore/unignore  
+Syntax: `/ctrust <player>`  
+
+***
+
+### /cdel
+Function: Deletes a channel from the channel list. Channels deleted in this manner can be restored with `/crestore` unless specified with `purge`. See `/cpurge`.  
+Arguments: Channel to delete, purge if applicable  
+Syntax: `/cdel <channel> [purge]`  
+
+***
 
 ## Admin-only commands
 
