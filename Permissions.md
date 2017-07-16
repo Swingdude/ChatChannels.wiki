@@ -4,6 +4,7 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 `chatchannels.channels` - Allows a player to switch channels using the command `/channel`
 
 `chatchannels.nick` - Allows a player to change their nickname using `/cnick`
+`chatchannels.nick.other` - Allows a player to change another player's nickname.
 
 `chatchannels.message.color` - Allows a player to use color in their messages.
 
