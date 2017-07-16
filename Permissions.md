@@ -63,6 +63,8 @@ This page is a breakdown of all the permissions in ChatChannels as of v0.5.0-BET
 
 `chatchannels.invite.override` - Allows a player to invite another player to any channel. Also allows a player to join any invite-only channel.
 
+`chatchannels.trust.override` - Allows a player to trust another player to any channel.
+
 `chatchannels.spy` - Allows a player to enable or disable spy mode, which causes them to see all messages in all channels.
 
 `chatchannels.mute` - Allows a player to mute/unmute another player.
