@@ -54,20 +54,6 @@ Syntax: `/cplayers`
 
 ***
 
-### /cspy
-Function: Allows a player to see all messages in all channels.  
-Arguments: none  
-Syntax: `/cspy`  
-
-***
-
-### /cmute
-Function: Mutes or unmakes a player.  
-Arguments: Player to be muted  
-Syntax: `/cmute <player>`  
-
-***
-
 ### /crealname
 Function: Finds the real name of a player.  
 Arguments: Player to find the real name of  
@@ -131,20 +117,6 @@ Syntax: `/csearch <flags>`
 
 ***
 
-### /crestore
-Function: Adds a channel to the channel list without overwriting the existing properties. Does not check if the channel actually existed. Used for restoring channels deleted with `/cdel`  
-Arguments: Channel to restore.  
-Syntax: `/crestore <channel>`   
-
-***
-
-### /cpurge
-Function: Deletes a channel and all of its properties from the config file.  
-Arguments: Channel to purge.  
-Syntax: `/crestore <channel>`   
-
-***
-
 ### /cinvite
 Function: Invites a player to an invite-only channel. The player will receive a notification when they are invited.  
 Arguments: Player to invite  
@@ -155,4 +127,32 @@ Syntax: `/cinvite <player>`
 ### /cmsg
 Function: Sends a private message to a player  
 Arguments: Recipient, message  
-Syntax: `/cmsg <player> <message>`   
+Syntax: `/cmsg <player> <message>` 
+
+## Admin-only commands
+
+### /cspy
+Function: Allows a player to see all messages in all channels.  
+Arguments: none  
+Syntax: `/cspy`  
+
+***
+
+### /cmute
+Function: Mutes or unmakes a player.  
+Arguments: Player to be muted  
+Syntax: `/cmute <player>`  
+
+***
+
+### /crestore
+Function: Adds a channel to the channel list without overwriting the existing properties. Does not check if the channel actually existed. Used for restoring channels deleted with `/cdel`  
+Arguments: Channel to restore.  
+Syntax: `/crestore <channel>`   
+
+***
+
+### /cpurge
+Function: Deletes a channel and all of its properties from the config file.  
+Arguments: Channel to purge.  
+Syntax: `/crestore <channel>`     
