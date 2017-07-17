@@ -7,7 +7,8 @@ Install this plugin like any other Bukkit plugin.
 3. Restart your server and let ChatChannels generate its config files.
 Congratulations! ChatChannels is now installed on your server!
 ## Configuration
-See the configuration page for information of the configuration values.
+The configuration is set up to default values that will work right out of the box.  
+If needed, [the configuration page](https://github.com/nlspector/ChatChannels/wiki/Configuration-File) has information on each value, though each is fairly self-explanatory.
 ## Permissions
 ChatChannels has prefabricated permission sets designed for easy setup! They are:
 * `chatchannels.basic`
@@ -46,4 +47,3 @@ In addition, it is suggested to remove permissions to use non-ChatChannels comma
 
 ## Using the plugin.
 Type in chat, and your message will automatically come out through ChatChannels! There are no commands to enable/disable it, as it will automatically intercept all chat messages 
-
